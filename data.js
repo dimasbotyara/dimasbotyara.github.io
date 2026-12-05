@@ -10,7 +10,7 @@ const SITE_DATA = {
   telegramCopyValue: "@dimasbotyara",
   discordHandle: "@dimas888",
   discordCopyValue: "dimas888",
-  totalRepos: 51,
+  totalRepos: 53,
 
   // Color palettes (Gruvbox Dark default + Gruvbox Light + Catppuccin Mocha + Ayu Mirage + Nord)
   themes: [
@@ -308,7 +308,7 @@ const SITE_DATA = {
             "могу проходить сквозь стены, но решил зависнуть прямо в твоём браузере",
             "свечусь ровно на rgb(171, 191, 116) [[swatch:rgb(171, 191, 116)]] — энергосберегающий!",
             "33 hp, класс ghost, 0 облачных серверов",
-            "я видел все 51 репозиторий димаса... некоторые реально древние руины 🤭",
+            "я видел все 53 репозитория димаса... некоторые реально древние руины 🤭",
             "✨",
             "не бойся, я не кусаюсь... пока радиус не 31 пиксель",
             "поболтаем ещё или мне парить дальше по сайту?"
@@ -364,14 +364,14 @@ const SITE_DATA = {
         playBtn: "запустить",
         codeBtn: "код",
         openRepo: "репозиторий",
-        shelfEyebrow: "// 51 репо и не останавливаюсь",
+        shelfEyebrow: "// 53 репо и не останавливаюсь",
         shelfTitle: "полка со всяким разным",
         shelfNote: "от rts и поддельного казино до языка программирования про пчёл",
         searchPlaceholder: "поиск по названию, описанию, стеку...",
         randomBtn: "рандомный репо",
         randomPicked: "выпало вот это:",
         emptySearch: "ничего не нашлось... попробуй другое слово или жми рандом :)",
-        allReposLink: "смотреть все 51 репозиторий на github",
+        allReposLink: "смотреть все 53 репозитория на github",
         aboutEyebrow: "// честно и без воды",
         aboutTitle: "как я пишу код и на чём сижу",
         stackEyebrow: "// мой зоопарк инструментов",
@@ -620,7 +620,7 @@ const SITE_DATA = {
             "i can phase through walls, yet i chose to haunt your browser tab",
             "glowing at exactly rgb(171, 191, 116) [[swatch:rgb(171, 191, 116)]] — eco-friendly!",
             "33 hp, ghost archetype, zero cloud servers",
-            "i've drifted through all 51 repos... some really are ancient ruins 🤭",
+            "i've drifted through all 53 repos... some really are ancient ruins 🤭",
             "✨",
             "don't worry, i don't bite... unless you step inside 31 pixels",
             "wanna chat more or should i drift off along the page?"
@@ -676,14 +676,14 @@ const SITE_DATA = {
         playBtn: "play now",
         codeBtn: "source",
         openRepo: "repo",
-        shelfEyebrow: "// 51 repos and counting",
+        shelfEyebrow: "// 53 repos and counting",
         shelfTitle: "the project shelf",
         shelfNote: "from a pure-python RTS and fake casino to a bee-themed programming language",
         searchPlaceholder: "filter by name, vibe, stack...",
         randomBtn: "roll random repo",
         randomPicked: "you rolled:",
         emptySearch: "nothing matched... try another word or hit random :)",
-        allReposLink: "browse all 51 repositories on github",
+        allReposLink: "browse all 53 repositories on github",
         aboutEyebrow: "// honest & zero fluff",
         aboutTitle: "how i code & what runs it",
         stackEyebrow: "// my box of tools",
@@ -1002,6 +1002,17 @@ const SITE_DATA = {
 
     // SELF-HOSTED / LAN
     {
+      name: "botyaraRP",
+      url: "https://github.com/dimasbotyara/botyaraRP",
+      cat: "selfhosted",
+      lang: "Python",
+      tags: ["LM Studio", "AI roleplay", "Flask", "EN/RU"],
+      desc: {
+        ru: "self-hosted веб-приложение для AI-ролевых историй с LM Studio: свои и приватные персонажи, потоковый чат, описание аватаров через vision, рейтинг, админка и бэкапы. Flask + SQLite, RU/EN, без CDN.",
+        en: "self-hosted AI roleplay web app for LM Studio: custom/private characters, streaming chats, vision-based avatar descriptions, ratings, an admin panel and backups. Flask + SQLite, EN/RU, no CDN."
+      }
+    },
+    {
       name: "botyarachess",
       url: "https://github.com/dimasbotyara/botyarachess",
       cat: "selfhosted",
@@ -1091,6 +1102,17 @@ const SITE_DATA = {
     },
 
     // LINUX & CLI
+    {
+      name: "botyaradm",
+      url: "https://github.com/dimasbotyara/botyaradm",
+      cat: "linux",
+      lang: "Python",
+      tags: ["TTY", "Wayland/X11", "39 themes", "zero-deps"],
+      desc: {
+        ru: "уютный display manager для X11, Wayland и TTY на Python + curses: запуск сессий, живые часы, автозапуск с обратным отсчётом, 39 тем и умная сортировка истории. Без pip и виртуального окружения.",
+        en: "cozy zero-dependency TTY display manager for X11, Wayland and TTY sessions — live clock, auto-launch countdown, 39 themes and smart history sorting. Pure Python + curses, no pip or venv."
+      }
+    },
     {
       name: "botyaraPAD",
       url: "https://github.com/dimasbotyara/botyaraPAD",
