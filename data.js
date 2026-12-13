@@ -10,7 +10,7 @@ const SITE_DATA = {
   telegramCopyValue: "@dimasbotyara",
   discordHandle: "@dimas888",
   discordCopyValue: "dimas888",
-  totalRepos: 53,
+  totalRepos: 55,
 
   // Color palettes (Gruvbox Dark default + Gruvbox Light + Catppuccin Mocha + Ayu Mirage + Nord)
   themes: [
@@ -308,7 +308,7 @@ const SITE_DATA = {
             "могу проходить сквозь стены, но решил зависнуть прямо в твоём браузере",
             "свечусь ровно на rgb(171, 191, 116) [[swatch:rgb(171, 191, 116)]] — энергосберегающий!",
             "33 hp, класс ghost, 0 облачных серверов",
-            "я видел все 53 репозитория димаса... некоторые реально древние руины 🤭",
+            "я видел все 55 репозиториев димаса... некоторые реально древние руины 🤭",
             "✨",
             "не бойся, я не кусаюсь... пока радиус не 31 пиксель",
             "поболтаем ещё или мне парить дальше по сайту?"
@@ -364,14 +364,14 @@ const SITE_DATA = {
         playBtn: "запустить",
         codeBtn: "код",
         openRepo: "репозиторий",
-        shelfEyebrow: "// 53 репо и не останавливаюсь",
+        shelfEyebrow: "// 55 репо и не останавливаюсь",
         shelfTitle: "полка со всяким разным",
         shelfNote: "от rts и поддельного казино до языка программирования про пчёл",
         searchPlaceholder: "поиск по названию, описанию, стеку...",
         randomBtn: "рандомный репо",
         randomPicked: "выпало вот это:",
         emptySearch: "ничего не нашлось... попробуй другое слово или жми рандом :)",
-        allReposLink: "смотреть все 53 репозитория на github",
+        allReposLink: "смотреть все 55 репозиториев на github",
         aboutEyebrow: "// честно и без воды",
         aboutTitle: "как я пишу код и на чём сижу",
         stackEyebrow: "// мой зоопарк инструментов",
@@ -620,7 +620,7 @@ const SITE_DATA = {
             "i can phase through walls, yet i chose to haunt your browser tab",
             "glowing at exactly rgb(171, 191, 116) [[swatch:rgb(171, 191, 116)]] — eco-friendly!",
             "33 hp, ghost archetype, zero cloud servers",
-            "i've drifted through all 53 repos... some really are ancient ruins 🤭",
+            "i've drifted through all 55 repos... some really are ancient ruins 🤭",
             "✨",
             "don't worry, i don't bite... unless you step inside 31 pixels",
             "wanna chat more or should i drift off along the page?"
@@ -676,14 +676,14 @@ const SITE_DATA = {
         playBtn: "play now",
         codeBtn: "source",
         openRepo: "repo",
-        shelfEyebrow: "// 53 repos and counting",
+        shelfEyebrow: "// 55 repos and counting",
         shelfTitle: "the project shelf",
         shelfNote: "from a pure-python RTS and fake casino to a bee-themed programming language",
         searchPlaceholder: "filter by name, vibe, stack...",
         randomBtn: "roll random repo",
         randomPicked: "you rolled:",
         emptySearch: "nothing matched... try another word or hit random :)",
-        allReposLink: "browse all 53 repositories on github",
+        allReposLink: "browse all 55 repositories on github",
         aboutEyebrow: "// honest & zero fluff",
         aboutTitle: "how i code & what runs it",
         stackEyebrow: "// my box of tools",
@@ -923,6 +923,17 @@ const SITE_DATA = {
       }
     },
     {
+      name: "massacre-rush",
+      url: "https://github.com/dimasbotyara/massacre-rush",
+      cat: "games",
+      lang: "Python",
+      tags: ["arena", "multiplayer", "RU/EN"],
+      desc: {
+        ru: "арена с видом сверху и рисованными картами. играй 1 на 1 или 2 на 2 по сети, выбирай улучшения между раундами и создавай свои карты.",
+        en: "hand-drawn top-down arena shooter with 1v1 and 2v2 matches, upgrade drafts between rounds and a built-in map editor."
+      }
+    },
+    {
       name: "botyaraTD",
       url: "https://github.com/dimasbotyara/botyaraTD",
       cat: "games",
@@ -1155,6 +1166,17 @@ const SITE_DATA = {
       desc: {
         ru: "однофайловый установщик и лаунчер моих игр с флешки для школьных компов на alt linux: сам собирает venv, показывает мини-fastfetch и живёт в gruvbox dark.",
         en: "one-file usb game installer & launcher for school linux labs (alt linux) — builds venvs, mini-fastfetch, self-updates from github, gruvbox dark."
+      }
+    },
+    {
+      name: "botyarazapret",
+      url: "https://github.com/dimasbotyara/botyarazapret",
+      cat: "linux",
+      lang: "Python",
+      tags: ["fork", "curses", "network"],
+      desc: {
+        ru: "форк утилиты для обхода DPI в discord и youtube на linux. терминальный интерфейс на curses, тестовые профили и проверка доменов.",
+        en: "fork of a linux DPI bypass tool for discord and youtube with a curses interface, test presets and domain checks."
       }
     },
     {
