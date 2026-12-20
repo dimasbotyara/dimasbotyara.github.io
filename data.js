@@ -10,7 +10,7 @@ const SITE_DATA = {
   telegramCopyValue: "@dimasbotyara",
   discordHandle: "@dimas888",
   discordCopyValue: "dimas888",
-  totalRepos: 55,
+  totalRepos: 61,
 
   // Color palettes (Gruvbox Dark default + Gruvbox Light + Catppuccin Mocha + Ayu Mirage + Nord)
   themes: [
@@ -308,7 +308,7 @@ const SITE_DATA = {
             "могу проходить сквозь стены, но решил зависнуть прямо в твоём браузере",
             "свечусь ровно на rgb(171, 191, 116) [[swatch:rgb(171, 191, 116)]] — энергосберегающий!",
             "33 hp, класс ghost, 0 облачных серверов",
-            "я видел все 55 репозиториев димаса... некоторые реально древние руины 🤭",
+            "я видел все 61 репозиторий димаса... некоторые реально древние руины 🤭",
             "✨",
             "не бойся, я не кусаюсь... пока радиус не 31 пиксель",
             "поболтаем ещё или мне парить дальше по сайту?"
@@ -364,14 +364,14 @@ const SITE_DATA = {
         playBtn: "запустить",
         codeBtn: "код",
         openRepo: "репозиторий",
-        shelfEyebrow: "// 55 репо и не останавливаюсь",
+        shelfEyebrow: "// 61 репо и не останавливаюсь",
         shelfTitle: "полка со всяким разным",
         shelfNote: "от rts и поддельного казино до языка программирования про пчёл",
         searchPlaceholder: "поиск по названию, описанию, стеку...",
         randomBtn: "рандомный репо",
         randomPicked: "выпало вот это:",
         emptySearch: "ничего не нашлось... попробуй другое слово или жми рандом :)",
-        allReposLink: "смотреть все 55 репозиториев на github",
+        allReposLink: "смотреть все 61 репозиторий на github",
         aboutEyebrow: "// честно и без воды",
         aboutTitle: "как я пишу код и на чём сижу",
         stackEyebrow: "// мой зоопарк инструментов",
@@ -620,7 +620,7 @@ const SITE_DATA = {
             "i can phase through walls, yet i chose to haunt your browser tab",
             "glowing at exactly rgb(171, 191, 116) [[swatch:rgb(171, 191, 116)]] — eco-friendly!",
             "33 hp, ghost archetype, zero cloud servers",
-            "i've drifted through all 55 repos... some really are ancient ruins 🤭",
+            "i've drifted through all 61 repos... some really are ancient ruins 🤭",
             "✨",
             "don't worry, i don't bite... unless you step inside 31 pixels",
             "wanna chat more or should i drift off along the page?"
@@ -676,14 +676,14 @@ const SITE_DATA = {
         playBtn: "play now",
         codeBtn: "source",
         openRepo: "repo",
-        shelfEyebrow: "// 55 repos and counting",
+        shelfEyebrow: "// 61 repos and counting",
         shelfTitle: "the project shelf",
         shelfNote: "from a pure-python RTS and fake casino to a bee-themed programming language",
         searchPlaceholder: "filter by name, vibe, stack...",
         randomBtn: "roll random repo",
         randomPicked: "you rolled:",
         emptySearch: "nothing matched... try another word or hit random :)",
-        allReposLink: "browse all 55 repositories on github",
+        allReposLink: "browse all 61 repositories on github",
         aboutEyebrow: "// honest & zero fluff",
         aboutTitle: "how i code & what runs it",
         stackEyebrow: "// my box of tools",
@@ -892,14 +892,58 @@ const SITE_DATA = {
       icon: "flask",
       tags: ["582 items", "dark / light", "RU / EN", "vanilla js", "no signup"],
       desc: {
-        ru: "единственная браузерная игра — уютная головоломка-алхимия: скрафти 582 элемента из 4 базовых. без установок и регистраций, прогресс хранится прямо в браузере, есть светлая и тёмная темы, русский и английский.",
-        en: "the one and only browser game here — a cozy element-combining puzzle where you craft 582 items from 4 basics. zero installs, zero signups, progress stays in your browser, dark/light themes, EN/RU."
+        ru: "единственная игра, в которую можно поиграть прямо с этой страницы, без сервера — уютная головоломка-алхимия: скрафти 582 элемента из 4 базовых. без установок и регистраций, прогресс хранится прямо в браузере, есть светлая и тёмная темы, русский и английский.",
+        en: "the one game you can play straight from this page, no server needed — a cozy element-combining puzzle where you craft 582 items from 4 basics. zero installs, zero signups, progress stays in your browser, dark/light themes, EN/RU."
       }
     }
   ],
 
   shelf: [
     // GAMES
+    {
+      name: "botyaratrain",
+      url: "https://github.com/dimasbotyara/botyaratrain",
+      cat: "games",
+      lang: "Python",
+      tags: ["train sim", "5 biomes", "day/night", "EN/RU"],
+      desc: {
+        ru: "уютный симулятор паровоза на pygame: кольцевой маршрут через 10 станций и 5 биомов — лес, пустыня, зима, болото и горы. вози грузы, следи за температурой двигателя и не сломайся посреди песчаной бури. 6 веток апгрейдов, погода, смена дня и ночи, RU/EN.",
+        en: "cozy pygame steam-train sim — drive a loop through 10 stations and 5 biomes: forest, desert, winter, swamp and mountains. haul cargo for distance pay, mind engine heat and don't break down in a sandstorm. 6 upgrade branches, weather, day/night, EN/RU."
+      }
+    },
+    {
+      name: "monobotyara",
+      url: "https://github.com/dimasbotyara/monobotyara",
+      cat: "games",
+      lang: "Python",
+      tags: ["platformer", "1-bit", "20 levels", "level editor"],
+      desc: {
+        ru: "платформер в 1-битной графике: 20 уровней, собранных вручную тайл за тайлом, без процедурной генерации вообще. койот-тайм, дэш, wall-jump, два босса, 33 ачивки, геймпад и встроенный редактор уровней. финал — ядро монолита.",
+        en: "1-bit platformer with 20 hand-crafted levels — every tile placed by hand, zero procedural generation. coyote time, dash, wall-jump, two bosses, 33 achievements, gamepad support and a built-in level editor. the run ends at the monolith core."
+      }
+    },
+    {
+      name: "botyarakart",
+      url: "https://github.com/dimasbotyara/botyarakart",
+      cat: "games",
+      lang: "JS / Flask",
+      tags: ["three.js", "multiplayer", "drift boost", "8 racers"],
+      desc: {
+        ru: "картинг прямо в браузере в духе supertuxkart: графика на three.js, комнаты по 4-буквенному коду через websocket, боты до 8 гонщиков, дрифт-бусты, 5 паверапов и две трассы. три круга — один чемпион, ставить ничего не надо.",
+        en: "browser kart racer in the spirit of supertuxkart — three.js graphics, flask + websocket rooms with 4-letter codes, ai bots up to 8 racers, drift boosts, 5 power-ups and two tracks. three laps, one champion, no install."
+      }
+    },
+    {
+      name: "botyaraplane",
+      url: "https://github.com/dimasbotyara/botyaraplane",
+      cat: "games",
+      lang: "Python",
+      tags: ["flappy-like", "PERFECT passes", "hangar", "EN/RU"],
+      desc: {
+        ru: "аркада про биплан в духе flappy bird: пять сменяющихся биомов, PERFECT-пролёты и комбо-цепочки, три паверапа, ангар на четыре самолёта, медали и 12 наград. пиксельный hud, чиптюн и сохранение прогресса.",
+        en: "flappy-bird-style biplane arcade — five rotating biomes, PERFECT passes and combo chains, three power-ups, a hangar with four planes, medals, 12 awards and saved progress. pixel-perfect HUD, chiptune, EN/RU."
+      }
+    },
     {
       name: "botyaraRTS",
       url: "https://github.com/dimasbotyara/botyaraRTS",
@@ -1113,6 +1157,28 @@ const SITE_DATA = {
     },
 
     // LINUX & CLI
+    {
+      name: "botyris",
+      url: "https://github.com/dimasbotyara/botyris",
+      cat: "linux",
+      lang: "Rust",
+      tags: ["rust", "image format", "chacha20", "cli"],
+      desc: {
+        ru: "экспериментальный формат картинок .byr на rust: каждый пиксель хранит 8 каналов — roygcbv и альфа — по 4 или 5 бит, упакованных msb-first. шифрование ChaCha20-Poly1305, cli `byr` для png и интерактивное меню в терминале.",
+        en: "experimental .byr image format in rust — every pixel stores 8 channels (roygcbv + alpha) at 4 or 5 bits with msb-first packing. authenticated chacha20-poly1305 encryption plus a `byr` cli for png conversion and an interactive menu."
+      }
+    },
+    {
+      name: "botyris-viewer",
+      url: "https://github.com/dimasbotyara/botyris-viewer",
+      cat: "linux",
+      lang: "Rust",
+      tags: ["rust", "egui viewer", "workspace", "cli"],
+      desc: {
+        ru: "та же идея, но уже как cargo-workspace из трёх крейтов: библиотека, cli и десктопный просмотрщик на egui/eframe. импорт-экспорт png, инспекция заголовка и расшифровка по паролю.",
+        en: "the full workspace version — core library, `byr` cli and a desktop viewer on egui/eframe. png import/export, header inspection and password decryption, all in one cargo workspace."
+      }
+    },
     {
       name: "botyaradm",
       url: "https://github.com/dimasbotyara/botyaradm",
