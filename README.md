@@ -64,15 +64,28 @@ python3 -m http.server 8080
 
 Then open `http://localhost:8080`.
 
+## 🖼 og preview card
+
+`assets/og-card.png` — the link preview you see in Telegram, Discord or Twitter — isn't a hand-drawn picture. It's generated entirely **in code** by [`tools/make_og_card.py`](tools/make_og_card.py): gruvbox window chrome, Unbounded wordmark, pills, the pixel frog from `favicon.svg`, the Tide Crab & Clover Moth sprites from `data.js`, and the palette stripe at the bottom.
+
+```bash
+pip install pillow
+python3 tools/make_og_card.py            # -> assets/og-card.png (1200x630)
+python3 tools/make_og_card.py --preview  # 2x copy to eyeball the result
+```
+
+Everything worth editing lives in two blocks at the top of the script: `COPY` for the texts and `C` for the colors. The **61 repos** / **5 palettes** counters are parsed straight from `data.js`, so they can never go stale again. Fonts (Unbounded, Rubik, JetBrains Mono) are pulled from the `google/fonts` repo into `tools/.fonts/` on the first run — that folder is gitignored, and cached fonts mean no network afterwards.
+
 ## 📁 files
 
 ```text
 .
 ├── index.html       # layout & anti-FOUC theme/locale bootstrap
 ├── styles.css       # Gruvbox Dark/Light themes, 5-font typography & responsive rules
-├── data.js          # RU/EN copy, Tide Crab pixels, all 55 repos & fastfetch data
+├── data.js          # RU/EN copy, Tide Crab pixels, all 61 repos & fastfetch data
 ├── app.js           # i18n, themes, terminal, Tide Crab AI, calculator & filters
 ├── favicon.svg      # pixel Gruvbox frog icon
+├── tools/           # make_og_card.py — the OG card generator (pure code, no design files)
 ├── assets/          # EN & RU README SVG banners + Open Graph card (og-card.png)
 ├── screenshots/     # EN & RU screenshots
 ├── README.md        # this file (English)

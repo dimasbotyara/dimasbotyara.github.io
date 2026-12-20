@@ -1,0 +1,6 @@
+# шрифтовый кэш генератора og-карточки — качается из google/fonts при первом запуске
+tools/.fonts/
+tools/og-card-preview.png
+
+__pycache__/
+*.pyc
