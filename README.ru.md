@@ -62,15 +62,28 @@ python3 -m http.server 8080
 
 И открой `http://localhost:8080`.
 
+## 🖼 og-карточка
+
+`assets/og-card.png` — превью ссылки, которое видно в телеге, дискорде и твиттере — не нарисовано руками. Его целиком **рисует код** в [`tools/make_og_card.py`](tools/make_og_card.py): окно gruvbox, вайрмарк Unbounded, пилюли, пиксельный лягух из `favicon.svg`, спрайты приливного краба и клеверного мотылька из `data.js` и полоса палитры внизу.
+
+```bash
+pip install pillow
+python3 tools/make_og_card.py            # -> assets/og-card.png (1200x630)
+python3 tools/make_og_card.py --preview  # 2x-копия, чтобы разглядеть результат
+```
+
+Всё, что хочется менять, лежит в двух блоках сверху скрипта: `COPY` — тексты, `C` — цвета. Счётчики **61 repos** и **5 palettes** парсятся прямо из `data.js`, так что устареть они больше не могут. Шрифты (Unbounded, Rubik, JetBrains Mono) в первый запуск качаются из репозитория `google/fonts` в `tools/.fonts/` — эта папка в .gitignore, а из кэша шрифты берутся уже без сети.
+
 ## 📁 структура
 
 ```text
 .
 ├── index.html       # разметка и ранняя инициализация темы и языка
 ├── styles.css       # темы Gruvbox Dark/Light, 5 шрифтов и адаптив
-├── data.js          # тексты RU/EN, пиксели Приливного краба, все 55 репо и fastfetch
+├── data.js          # тексты RU/EN, пиксели Приливного краба, все 61 репо и fastfetch
 ├── app.js           # локализация, темы, терминал, краб, калькулятор и фильтры
 ├── favicon.svg      # пиксельная лягуха в Gruvbox
+├── tools/           # make_og_card.py — генератор og-карточки (чистый код, без макетов)
 ├── assets/          # SVG-баннеры для README (EN и RU) + OG-карточка (og-card.png)
 ├── screenshots/     # скриншоты сайта (EN и RU)
 ├── README.md        # README на английском
